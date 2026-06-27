@@ -1,0 +1,17 @@
+name: astrbot_plugin_persona_extractor
+display_name: Persona Extractor
+desc: 从群聊历史中自动提取用户对话特征，生成人格配置
+version: v1.0.0
+author: je1ght
+repo: ""
+category: AI
+tags: [persona, extraction, personality, chat-history]
+help: |
+  /persona_gen run <QQ号> <名称> [别名] - 从聊天记录生成人格
+  /persona_gen preview <QQ号> - 预览提取结果
+  /persona_gen list - 列出已有人格
+  /persona_gen update <名称> - 更新已有人格
+  /persona_gen delete <名称> - 删除人格
+  /persona_gen alias <名称> <别名> - 设置别名
+support_platforms: [aiocqhttp]
+astrbot_version: ">=4.22.0"

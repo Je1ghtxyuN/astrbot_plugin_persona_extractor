@@ -1,0 +1,67 @@
+{
+  "enable_collection": {
+    "type": "bool",
+    "default": true,
+    "description": "是否启用消息采集（如已安装self_learning可关闭）"
+  },
+  "max_messages_per_user": {
+    "type": "int",
+    "default": 5000,
+    "description": "每用户最大消息存储量"
+  },
+  "read_self_learning_db": {
+    "type": "bool",
+    "default": false,
+    "description": "是否同时读取self_learning的消息数据"
+  },
+  "pair_time_window": {
+    "type": "int",
+    "default": 120,
+    "description": "对话对匹配时间窗口（秒）"
+  },
+  "min_msg_length": {
+    "type": "int",
+    "default": 3,
+    "description": "消息最小长度"
+  },
+  "max_msg_length": {
+    "type": "int",
+    "default": 100,
+    "description": "消息最大长度"
+  },
+  "max_pairs": {
+    "type": "int",
+    "default": 60,
+    "description": "最大对话对数量"
+  },
+  "max_standalone": {
+    "type": "int",
+    "default": 40,
+    "description": "最大独立消息数量"
+  },
+  "extraction_days": {
+    "type": "int",
+    "default": 30,
+    "description": "提取最近N天的消息"
+  },
+  "auto_generate": {
+    "type": "bool",
+    "default": false,
+    "description": "是否启用人格自动生成"
+  },
+  "auto_threshold": {
+    "type": "int",
+    "default": 500,
+    "description": "自动生成所需消息数阈值"
+  },
+  "auto_update_interval_days": {
+    "type": "int",
+    "default": 7,
+    "description": "自动更新间隔（天）"
+  },
+  "extra_instructions": {
+    "type": "text",
+    "default": "",
+    "description": "追加到人格提示词末尾的额外指令"
+  }
+}
