@@ -21,15 +21,6 @@
 | `/persona_gen delete <名称>` | 管理员 | 删除人格 |
 | `/persona_gen alias <名称> <别名>` | 管理员 | 设置别名 |
 
-## 使用示例
-
-```
-/persona_gen preview 1666739971
-/persona_gen run 1666739971 秋藤 也叫🦌🦌🦌
-/persona_gen update 秋藤
-/persona 秋藤
-```
-
 ## 配置
 
 在 AstrBot 管理面板中配置，或编辑 `data/config/astrbot_plugin_persona_extractor_config.json`。
